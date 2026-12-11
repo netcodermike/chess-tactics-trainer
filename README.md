@@ -67,3 +67,5 @@ Use the exact platform/toolchain above. Preserve originals and use synthetic fix
 Read [contributing](CONTRIBUTING.md) before changing the app, and [security/privacy](SECURITY.md) before supplying private data. Use synthetic fixtures for tests. No telemetry, paid API key, or account is required by the app itself. Dependencies, when present, are stated in Requirements.
 
 [MIT license](LICENSE), copyright 2026 netcodermike.
+
+After you solve a position, the board shows where the checking piece moved. **Replay starting position** lets you try the same exercise again without counting it twice. The Swing edition accepts Enter to check a coordinate move.
